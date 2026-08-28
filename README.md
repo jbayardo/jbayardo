@@ -2,7 +2,7 @@
 
 I was born and raised in Buenos Aires, Argentina, and educated at the [University of Buenos Aires](https://uba.ar/) in [Computer Science](http://dc.uba.ar/). I currently live in Redmond, WA with my fiancé Lucia!
 
-I work as a Senior Software Engineer at [GitHub Copilot](https://github.com/features/copilot), part of the Core Runtime team.
+I work as a Principal Software Engineer at [GitHub Copilot](https://github.com/features/copilot), part of the Core Runtime team.
 
 Before this, I spent:
 - 1 year at [Microsoft Copilot Studio](https://www.microsoft.com/en-us/microsoft-365-copilot/microsoft-copilot-studio/)'s AI Operations & Engineering Excellence team working on autonomous agents for enterprise use-cases
